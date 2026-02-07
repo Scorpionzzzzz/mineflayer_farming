@@ -1,0 +1,25 @@
+{
+  "name": "minecraft-bot",
+  "version": "1.0.0",
+  "description": "Advanced Minecraft bot using Mineflayer with Discord integration",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "minecraft",
+    "mineflayer",
+    "bot",
+    "discord"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.20.1",
+    "mineflayer-pathfinder": "^2.4.4",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.1"
+  }
+}
